@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About Me
 
-Results-driven **Frontend Software Engineer** with **3 years** of professional experience building scalable web and mobile applications. I specialize in **React.js**, **Angular 12/14**, **TypeScript**, and **React Native** — delivering enterprise-grade IoT platforms, HRMS systems, and real-time dashboards with **SignalR** and **WebSockets**.
+Results-driven **Frontend Focused Software Engineer** with **3 years** of professional experience building scalable web and mobile applications. I specialize in **React.js**, **Angular 12/14**, **TypeScript**, and **React Native** — delivering enterprise-grade IoT platforms, HRMS systems, and real-time dashboards with **SignalR** and **WebSockets**.
 
 Currently working at **Kemsys Technologies Pvt. Ltd., Ahmedabad** — building production-ready solutions used by 100+ enterprise users across IoT monitoring and HR management platforms.
 
